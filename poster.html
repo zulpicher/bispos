@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#A5CEFF">
+  <title>Poster – BISPOS</title>
+
+  <!-- Favicon -->
+  <link rel="icon" href="assets/media/cropped-LOGO-scaled-2-32x32.jpg" sizes="32x32">
+  <link rel="icon" href="assets/media/cropped-LOGO-scaled-2-192x192.jpg" sizes="192x192">
+  <link rel="apple-touch-icon" href="assets/media/cropped-LOGO-scaled-2-180x180.jpg">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet Utama -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Section 1: Video Header Poster -->
+  <section class="hero-video">
+    <video autoplay muted loop playsinline controls controlslist="nodownload" preload="metadata">
+      <source src="assets/media/poster.mp4" type="video/mp4">
+      Browser kamu tidak mendukung pemutar video.
+    </video>
+  </section>
+
+  <!-- Konten Utama -->
+  <main class="container">
+    <div class="accordion">
+
+      <!-- Accordion 1: Materi (Slider 11 Gambar) -->
+      <details open>
+        <summary>Materi</summary>
+        <div class="accordion-content">
+          <div class="slider-wrapper">
+            <div class="slider-track">
+              <img src="assets/media/poster-1-scaled.jpg" alt="Materi Poster 1" loading="lazy">
+              <img src="assets/media/poster-2-scaled.jpg" alt="Materi Poster 2" loading="lazy">
+              <img src="assets/media/poster-3-1-scaled.jpg" alt="Materi Poster 3" loading="lazy">
+              <img src="assets/media/poster-04-scaled.jpg" alt="Materi Poster 4" loading="lazy">
+              <img src="assets/media/poster-5-scaled.jpg" alt="Materi Poster 5" loading="lazy">
+              <img src="assets/media/poster-6-scaled.jpg" alt="Materi Poster 6" loading="lazy">
+              <img src="assets/media/poster-7-scaled.jpg" alt="Materi Poster 7" loading="lazy">
+              <img src="assets/media/poster-8-scaled.jpg" alt="Materi Poster 8" loading="lazy">
+              <img src="assets/media/poster-9-1-scaled.jpg" alt="Materi Poster 9" loading="lazy">
+              <img src="assets/media/poster-10-scaled.jpg" alt="Materi Poster 10" loading="lazy">
+              <img src="assets/media/poster-11-scaled.jpg" alt="Materi Poster 11" loading="lazy">
+            </div>
+            <button type="button" class="slider-btn prev" aria-label="Sebelumnya">&#10094;</button>
+            <button type="button" class="slider-btn next" aria-label="Selanjutnya">&#10095;</button>
+          </div>
+        </div>
+      </details>
+
+      <!-- Accordion 2: LKPD Poster (Nama + 10 PG + 5 Esai) -->
+      <details>
+        <summary>LKPD</summary>
+        <div class="accordion-content">
+          <div id="quiz-poster"></div>
+        </div>
+      </details>
+
+      <!-- Accordion 3: Tugas Kelompok -->
+      <details>
+        <summary>Tugas Kelompok</summary>
+        <div class="accordion-content">
+          <h3 style="font-family: var(--font-heading); font-size: 1.3rem; margin-bottom: 16px; color: var(--text-dark);">
+            Petunjuk Pengerjaan
+          </h3>
+
+          <ol class="numbered-list">
+            <li>Bentuklah kelompok dengan beranggotakan 5/6/7 orang dengan cara dipilih, sudah ditentukan, ataupun secara acak.</li>
+            <li>Setelah kelompok terbentuk, kerjakanlah tugas kelompok sesuai dengan urutan kelompok masing-masing.</li>
+            <li>Setiap kelompok hanya menggunakan 1 laptop/komputer, Guru bisa menggunakan laptop/komputer sekolah jika memungkinkan.</li>
+            <li>Tekan/klik tombol sesuai dengan urutan kelompok.</li>
+            <li>Setelah terbuka tugas kelompok, tuliskan nama kelompok misalnya (Kelompok 1).</li>
+            <li>Setelah menulis nama kelompok, Guru menghitung aba-aba 1, 2, dan 3, lalu setiap kelompok mengerjakan secara bersamaan dan setiap anggota kelompok bekerja saling bergantian menyusun teka-teki <em>puzzle</em>.</li>
+            <li>Setelah selesai mengerjakan tugas kelompok, jangan lupa ambil cuplikan gambar (<em>screenshot</em>) untuk dokumentasi penilaian.</li>
+          </ol>
+
+          <!-- Tombol Link Tugas Kelompok 1 - 6 -->
+          <div class="group-grid">
+            <a href="https://www.educaplay.com/learning-resources/31498172-menyusun.html" target="_blank" rel="noopener" class="btn">Kelompok 1</a>
+            <a href="https://www.educaplay.com/learning-resources/31499295-menyusun.html" target="_blank" rel="noopener" class="btn">Kelompok 2</a>
+            <a href="https://www.educaplay.com/learning-resources/31499292-menyusun.html" target="_blank" rel="noopener" class="btn">Kelompok 3</a>
+            <a href="https://www.educaplay.com/learning-resources/31499293-menyusun.html" target="_blank" rel="noopener" class="btn">Kelompok 4</a>
+            <a href="https://www.educaplay.com/learning-resources/31499848-menyusun.html" target="_blank" rel="noopener" class="btn">Kelompok 5</a>
+            <a href="https://www.educaplay.com/learning-resources/31508920-menyusun.html" target="_blank" rel="noopener" class="btn">Kelompok 6</a>
+          </div>
+        </div>
+      </details>
+
+    </div>
+  </main>
+
+  <!-- Scripts -->
+  <script src="assets/js/layout.js"></script>
+  <script src="assets/js/slider.js"></script>
+  <script src="assets/js/quiz-engine.js"></script>
+
+  <!-- Data Soal LKPD Poster -->
+  <script>
+    initQuiz("quiz-poster", {
+      title: "LKPD Poster",
+      questions: [
+        {
+          type: "short_text",
+          question: "Masukkan Nama Lengkap Kamu:",
+          placeholder: "Contoh: Budi Santoso"
+        },
+        {
+          type: "radio",
+          question: "1. Berdasarkan tujuannya, poster berikut termasuk ke dalam jenis poster?",
+          image: "assets/media/poster-melukis.webp",
+          options: [
+            "A. Poster Niaga",
+            "B. Poster Layanan Masyarakat",
+            "C. Poster Pendidikan",
+            "D. Poster Kegiatan"
+          ],
+          answer: 3
+        },
+        {
+          type: "radio",
+          question: "2. Informasi utama yang disampaikan pada poster di bawah adalah?",
+          image: "assets/media/poster-melukis.webp",
+          options: [
+            "A. Ajakan untuk membeli peralatan melukis secara massal",
+            "B. Undangan untuk mengikuti lomba melukis pada tanggal 14 Juni 2026",
+            "C. Aturan cara melukis yang baik dan benar bagi anak usia 6-12 tahun",
+            "D. Promosi penyewaan Aula Serbaguna Kota"
+          ],
+          answer: 1
+        },
+        {
+          type: "radio",
+          question: "3. Poster di bawah ini menampilkan visualisasi dari slogan \"Buku Jendela Dunia\". Poster tersebut diklasifikasikan sebagai?",
+          image: "assets/media/poster-ajakan.jpe",
+          options: [
+            "A. Poster Pendidikan",
+            "B. Poster Niaga",
+            "C. Poster Kegiatan",
+            "D. Poster Layanan Masyarakat"
+          ],
+          answer: 0
+        },
+        {
+          type: "radio",
+          question: "4. Pesan persuasif yang tersirat dari kalimat \"Buku Jendela Dunia\" pada poster di bawah adalah?",
+          image: "assets/media/poster-ajakan.jpe",
+          options: [
+            "A. Buku hanya bisa dibaca dengan baik jika berada di dekat jendela",
+            "B. Dengan membaca buku, kita dapat membuka wawasan dan mengetahui banyak ilmu pengetahuan",
+            "C. Jendela di seluruh dunia sebaiknya terbuat dari tumpukan buku bekas",
+            "D. Kita harus menjual dan mendistribusikan buku ke seluruh jendela di dunia"
+          ],
+          answer: 1
+        },
+        {
+          type: "radio",
+          question: "5. Poster yang didesain secara khusus menggunakan perangkat lunak komputer dan disebarkan melalui platform media sosial seperti Instagram, WhatsApp, atau Facebook disebut?",
+          options: [
+            "A. Poster Cetak",
+            "B. Poster Digital",
+            "C. Poster Komersial",
+            "D. Poster Manual"
+          ],
+          answer: 1
+        },
+        {
+          type: "radio",
+          question: "6. Perbedaan utama antara kalimat imperatif dan kalimat persuasif pada teks poster adalah?",
+          options: [
+            "A. Imperatif bersifat membujuk secara halus, persuasif bersifat memaksa dan kaku",
+            "B. Imperatif mengandung unsur berita, persuasif mengandung unsur pertanyaan",
+            "C. Imperatif bersifat memerintah/memberi instruksi yang tegas, persuasif bersifat mengajak/membujuk dengan halus",
+            "D. Imperatif hanya digunakan di dalam poster niaga, persuasif hanya digunakan di dalam poster pendidikan"
+          ],
+          answer: 2
+        },
+        {
+          type: "radio",
+          question: "7. \"Ayo, gunakan helm standar SNI untuk keselamatan dan kenyamanan Anda berkendara!\"<br>Kalimat tersebut merupakan contoh dari kalimat?",
+          options: [
+            "A. Deklaratif",
+            "B. Interogatif",
+            "C. Imperatif",
+            "D. Persuasif"
+          ],
+          answer: 3
+        },
+        {
+          type: "radio",
+          question: "8. Sebuah perusahaan makanan mengeluarkan poster bergambar produk mi instan rasa baru beserta rincian harganya. Berdasarkan tujuannya, poster tersebut termasuk ke dalam jenis?",
+          options: [
+            "A. Poster Niaga",
+            "B. Poster Layanan Masyarakat",
+            "C. Poster Pendidikan",
+            "D. Poster Kegiatan"
+          ],
+          answer: 0
+        },
+        {
+          type: "radio",
+          question: "9. Ciri-ciri kebahasaan yang paling baik dan tepat digunakan dalam mendesain sebuah poster adalah?",
+          options: [
+            "A. Panjang, bertele-tele, dan menggunakan gaya bahasa kiasan tingkat tinggi",
+            "B. Singkat, padat, jelas, sugestif, dan mudah menarik perhatian pembaca",
+            "C. Berisi paragraf panjang yang menjelaskan detail suatu benda secara rinci dan kronologis",
+            "D. Menggunakan bahasa asing dan istilah medis yang jarang dipahami oleh masyarakat umum"
+          ],
+          answer: 1
+        },
+        {
+          type: "radio",
+          question: "10. Di bawah ini yang merupakan contoh kalimat imperatif yang tepat untuk poster layanan masyarakat tentang lingkungan adalah?",
+          options: [
+            "A. \"Mari kita bersama-sama menanam pohon di sekitar rumah\"",
+            "B. \"Tahukah Anda bahwa timbunan sampah plastik sangat berbahaya bagi bumi?\"",
+            "C. \"Matikan lampu dan keran air jika sudah tidak digunakan!\"",
+            "D. \"Bumi kita semakin panas setiap tahunnya karena efek rumah kaca\""
+          ],
+          answer: 2
+        },
+        {
+          type: "textarea",
+          question: "Esai 1: Buatlah 1 contoh kalimat imperatif untuk poster yang bertema \"Menjaga Kebersihan Kelas\"!"
+        },
+        {
+          type: "textarea",
+          question: "Esai 2: Buatlah 1 contoh kalimat persuasif untuk poster yang bertema \"Gemar Menabung Sejak Dini\"!"
+        },
+        {
+          type: "textarea",
+          question: "Esai 3: Jelaskan apa perbedaan mendasar antara Poster Cetak dan Poster Digital menurut pemahamanmu!"
+        },
+        {
+          type: "textarea",
+          question: "Esai 4: Sebutkan 4 klasifikasi poster berdasarkan tujuannya yang telah kamu pelajari!"
+        },
+        {
+          type: "textarea",
+          question: "Esai 5: Mengapa bahasa dan kalimat yang digunakan di dalam poster harus dirancang secara singkat, jelas, dan menarik? Jelaskan alasannya!"
+        }
+      ]
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#A5CEFF">
+  <title>Slogan – BISPOS</title>
+
+  <!-- Favicon -->
+  <link rel="icon" href="assets/media/cropped-LOGO-scaled-2-32x32.jpg" sizes="32x32">
+  <link rel="icon" href="assets/media/cropped-LOGO-scaled-2-192x192.jpg" sizes="192x192">
+  <link rel="apple-touch-icon" href="assets/media/cropped-LOGO-scaled-2-180x180.jpg">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet Utama -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Section 1: Video Header Slogan -->
+  <section class="hero-video">
+    <video autoplay muted loop playsinline controls controlslist="nodownload" preload="metadata">
+      <source src="assets/media/slogan.mp4" type="video/mp4">
+      Browser kamu tidak mendukung pemutar video.
+    </video>
+  </section>
+
+  <!-- Konten Utama -->
+  <main class="container">
+    <div class="accordion">
+
+      <!-- Accordion 1: Materi (Slider 7 Gambar) -->
+      <details open>
+        <summary>Materi</summary>
+        <div class="accordion-content">
+          <div class="slider-wrapper">
+            <div class="slider-track">
+              <img src="assets/media/slogan-1-scaled.jpg" alt="Materi Slogan 1" loading="lazy">
+              <img src="assets/media/slogan-2-scaled.jpg" alt="Materi Slogan 2" loading="lazy">
+              <img src="assets/media/slogan-3-scaled.jpg" alt="Materi Slogan 3" loading="lazy">
+              <img src="assets/media/slogan-4-scaled.jpg" alt="Materi Slogan 4" loading="lazy">
+              <img src="assets/media/slogan-5-scaled.jpg" alt="Materi Slogan 5" loading="lazy">
+              <img src="assets/media/slogan-6-scaled.jpg" alt="Materi Slogan 6" loading="lazy">
+              <img src="assets/media/slogan-7-scaled.jpg" alt="Materi Slogan 7" loading="lazy">
+            </div>
+            <button type="button" class="slider-btn prev" aria-label="Sebelumnya">&#10094;</button>
+            <button type="button" class="slider-btn next" aria-label="Selanjutnya">&#10095;</button>
+          </div>
+        </div>
+      </details>
+
+      <!-- Accordion 2: LKPD Slogan (Kuis 10 Soal Pilihan Ganda) -->
+      <details>
+        <summary>LKPD</summary>
+        <div class="accordion-content">
+          <div id="quiz-slogan"></div>
+        </div>
+      </details>
+
+    </div>
+  </main>
+
+  <!-- Scripts -->
+  <script src="assets/js/layout.js"></script>
+  <script src="assets/js/slider.js"></script>
+  <script src="assets/js/quiz-engine.js"></script>
+
+  <!-- Data Soal LKPD Slogan -->
+  <script>
+    initQuiz("quiz-slogan", {
+      title: "LKPD Slogan",
+      questions: [
+        {
+          type: "radio",
+          question: "<strong>\"Tiada hari tanpa prestasi\"</strong><br>Tujuan utama dari pernyataan tersebut adalah?",
+          options: [
+            "A. Menginformasikan jadwal perlombaan setiap hari.",
+            "B. Memotivasi seseorang untuk selalu meraih hasil terbaik.",
+            "C. Menjelaskan cara mendapatkan piala penghargaan.",
+            "D. Menceritakan pengalaman seseorang dalam berprestasi."
+          ],
+          answer: 1
+        },
+        {
+          type: "radio",
+          question: "<strong>\"Tiada hari tanpa prestasi\"</strong><br>Makna yang paling tepat dari slogan tersebut adalah?",
+          options: [
+            "A. Setiap hari harus diisi dengan kegiatan yang bermanfaat dan unggul",
+            "B. Prestasi hanya bisa diraih jika kita bekerja selama 24 jam",
+            "C. Keberhasilan adalah milik mereka yang memiliki banyak waktu luang",
+            "D. Kita tidak boleh istirahat sebelum mendapatkan juara"
+          ],
+          answer: 0
+        },
+        {
+          type: "radio",
+          question: "<strong>\"Hijaukan bumi, segarkan paru-paru kita\"</strong><br>Karakteristik kebahasaan yang paling menonjol pada slogan tersebut adalah?",
+          options: [
+            "A. Menggunakan kalimat berita yang sangat panjang",
+            "B. Menggunakan kata-kata yang puitis dan sulit dipahami",
+            "C. Menggunakan kalimat yang singkat, padat, dan persuasif",
+            "D. Menggunakan bahasa formal yang kaku dan teknis"
+          ],
+          answer: 2
+        },
+        {
+          type: "radio",
+          question: "<strong>\"Hijaukan bumi, segarkan paru-paru kita\"</strong><br>Pesan utama yang ingin disampaikan melalui slogan tersebut adalah?",
+          options: [
+            "A. Larangan untuk merokok di tempat umum",
+            "B. Ajakan untuk menanam pohon demi kesehatan udara",
+            "C. Perintah untuk membeli alat penyaring udara",
+            "D. Informasi mengenai letak hutan kota"
+          ],
+          answer: 1
+        },
+        {
+          type: "radio",
+          question: "Jika kata \"<strong>segarkan</strong>\" diganti, kata manakah yang tetap menjaga rima dan makna persuasif slogan tersebut?",
+          options: [
+            "A. Bersihkan",
+            "B. Amankan",
+            "C. Sehatkan",
+            "D. Lindungi"
+          ],
+          answer: 2
+        },
+        {
+          type: "radio",
+          question: "<strong>\"Sehat - Mahal - Itu - Mencegah - Sebelum - Sakit - Lebih Baik\"</strong><br>Susunan slogan yang paling tepat dan logis dari kata-kata acak tersebut adalah?",
+          options: [
+            "A. Sakit itu mahal, sehat lebih baik mencegah",
+            "B. Mencegah lebih baik daripada mengobati penyakit",
+            "C. Sehat itu mahal, mencegah lebih baik daripada sakit",
+            "D. Sebelum sakit, sehat itu adalah hal yang mahal"
+          ],
+          answer: 2
+        },
+        {
+          type: "radio",
+          question: "Ilustrasi:<br>\"<strong>Banyak siswa yang jajan sembarangan di depan sekolah sehingga sering mengalami sakit perut</strong>\"<br>Slogan yang paling sesuai untuk mengatasi masalah pada ilustrasi tersebut adalah?",
+          options: [
+            "A. Makanan sehat, tubuh kuat, belajar pun hebat",
+            "B. Buku adalah sumber ilmu yang paling utama",
+            "C. Bersatu kita teguh, bercerai kita runtuh",
+            "D. Hemat pangkal kaya, rajin pangkal pandai"
+          ],
+          answer: 0
+        },
+        {
+          type: "radio",
+          question: "<strong>\"Satu imunisasi untuk kesehatan masa depan\"</strong><br>Sasaran utama dari slogan di atas adalah?",
+          options: [
+            "A. Para lansia yang ingin menjaga kebugaran",
+            "B. Orang tua yang memiliki bayi atau anak kecil",
+            "C. Siswa sekolah menengah yang sedang ujian",
+            "D. Pegawai kantor yang bekerja lembur"
+          ],
+          answer: 1
+        },
+        {
+          type: "radio",
+          question: "<strong>Perhatikan beberapa teks berikut!</strong><br>(1) Gunakan listrik seperlunya.<br>(2) Dijual rumah tipe 36, hubungi 08123.<br>(3) Buanglah sampah pada tempatnya!<br>(4) Hadirilah seminar motivasi di aula kota esok hari.<br>Di antara teks tersebut, manakah yang murni merupakan bentuk slogan?",
+          options: [
+            "A. (1) dan (3)",
+            "B. (2) dan (4)",
+            "C. (1) dan (2)",
+            "D. (3) dan (4)"
+          ],
+          answer: 0
+        },
+        {
+          type: "radio",
+          question: "<strong>\"Sebuah sekolah ingin dikenal sebagai institusi yang mengedepankan kejujuran di atas segalanya\"</strong><br>Slogan manakah yang paling representatif untuk visi sekolah tersebut?",
+          options: [
+            "A. Prestasi tinggi, budi pekerti tetap nomor satu",
+            "B. Ilmu yang banyak membawa kita ke masa depan",
+            "C. Jujur dalam melangkah, mulia dalam berkarya",
+            "D. Datang untuk belajar, pulang membawa ilmu"
+          ],
+          answer: 2
+        }
+      ]
+    });
+  </script>
+</body>
+</html>

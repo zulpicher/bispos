@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#A5CEFF">
+  <title>Iklan – BISPOS</title>
+
+  <!-- Favicon -->
+  <link rel="icon" href="assets/media/cropped-LOGO-scaled-2-32x32.jpg" sizes="32x32">
+  <link rel="icon" href="assets/media/cropped-LOGO-scaled-2-192x192.jpg" sizes="192x192">
+  <link rel="apple-touch-icon" href="assets/media/cropped-LOGO-scaled-2-180x180.jpg">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet Utama -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Section 1: Video Header Iklan -->
+  <section class="hero-video">
+    <video autoplay muted loop playsinline controls controlslist="nodownload" preload="metadata">
+      <source src="assets/media/iklan.mp4" type="video/mp4">
+      Browser kamu tidak mendukung pemutar video.
+    </video>
+  </section>
+
+  <!-- Konten Utama -->
+  <main class="container">
+    <div class="accordion">
+
+      <!-- Accordion 1: Materi (Video + Slider 7 Gambar) -->
+      <details open>
+        <summary>Materi</summary>
+        <div class="accordion-content">
+          <!-- Video Materi Iklan -->
+          <div style="max-width: 900px; margin: 0 auto 24px;">
+            <video controls controlslist="nodownload" preload="metadata" style="width: 100%; border-radius: 12px; background: #000;">
+              <source src="assets/media/iklan-2.mp4" type="video/mp4">
+              Browser kamu tidak mendukung pemutar video.
+            </video>
+          </div>
+
+          <!-- Slider 7 Gambar Materi -->
+          <div class="slider-wrapper">
+            <div class="slider-track">
+              <img src="assets/media/iklan-3-scaled.jpg" alt="Materi Iklan 1" loading="lazy">
+              <img src="assets/media/iklan-4-scaled.jpg" alt="Materi Iklan 2" loading="lazy">
+              <img src="assets/media/iklan-5-scaled.jpg" alt="Materi Iklan 3" loading="lazy">
+              <img src="assets/media/iklan-6-scaled.jpg" alt="Materi Iklan 4" loading="lazy">
+              <img src="assets/media/iklan-7-scaled.jpg" alt="Materi Iklan 5" loading="lazy">
+              <img src="assets/media/iklan-8-scaled.jpg" alt="Materi Iklan 6" loading="lazy">
+              <img src="assets/media/iklan-9-scaled.jpg" alt="Materi Iklan 7" loading="lazy">
+            </div>
+            <button type="button" class="slider-btn prev" aria-label="Sebelumnya">&#10094;</button>
+            <button type="button" class="slider-btn next" aria-label="Selanjutnya">&#10095;</button>
+          </div>
+        </div>
+      </details>
+
+      <!-- Accordion 2: LKPD Iklan (Kuis 4 Soal Checkbox) -->
+      <details>
+        <summary>LKPD</summary>
+        <div class="accordion-content">
+          <div id="quiz-iklan"></div>
+        </div>
+      </details>
+
+    </div>
+  </main>
+
+  <!-- Scripts -->
+  <script src="assets/js/layout.js"></script>
+  <script src="assets/js/slider.js"></script>
+  <script src="assets/js/quiz-engine.js"></script>
+
+  <!-- Data Soal LKPD Iklan -->
+  <script>
+    const opsiIklan = [
+      "Nama produk",             // indeks 0
+      "Penjelasan tentang produk", // indeks 1
+      "Keunggulan Produk",       // indeks 2
+      "Cara mendapatkan produk", // indeks 3
+      "Informasi harga",         // indeks 4
+      "Testimoni"                // indeks 5
+    ];
+
+    initQuiz("quiz-iklan", {
+      title: "LKPD Iklan",
+      questions: [
+        {
+          type: "checkbox",
+          question: "1. Perhatikan iklan di bawah ini! Informasi yang terdapat pada iklan tersebut adalah?<br><strong>Centang pilihan yang benar!</strong>",
+          image: "assets/media/iklan.jpe",
+          options: opsiIklan,
+          answer: [0, 1, 2] // TODO: Sesuaikan indeks kunci jawaban dengan gambar soal 1
+        },
+        {
+          type: "checkbox",
+          question: "2. Perhatikan iklan di bawah ini! Informasi yang terdapat pada iklan tersebut adalah?<br><strong>Centang pilihan yang benar!</strong>",
+          image: "assets/media/iklannnn.jpe",
+          options: opsiIklan,
+          answer: [0, 1, 2] // TODO: Sesuaikan indeks kunci jawaban dengan gambar soal 2
+        },
+        {
+          type: "checkbox",
+          question: "3. Perhatikan iklan di bawah ini! Informasi yang terdapat pada iklan tersebut adalah?<br><strong>Centang pilihan yang benar!</strong>",
+          image: "assets/media/Poster-Kelompok-3.jpe",
+          options: opsiIklan,
+          answer: [0, 1, 2] // TODO: Sesuaikan indeks kunci jawaban dengan gambar soal 3
+        },
+        {
+          type: "checkbox",
+          question: "4. Perhatikan iklan di bawah ini! Informasi yang terdapat pada iklan tersebut adalah?<br><strong>Centang pilihan yang benar!</strong>",
+          image: "assets/media/ikaln.jpe",
+          options: opsiIklan,
+          answer: [0, 1, 2] // TODO: Sesuaikan indeks kunci jawaban dengan gambar soal 4
+        }
+      ]
+    });
+  </script>
+</body>
+</html>
