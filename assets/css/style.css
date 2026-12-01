@@ -42,6 +42,12 @@ img, video {
   display: block;
 }
 
+/* Video dekorasi (autoplay) tidak bisa diklik/hover seperti GIF */
+video[autoplay] {
+  pointer-events: none;
+  user-select: none;
+}
+
 a {
   text-decoration: none;
   color: inherit;
@@ -76,8 +82,8 @@ a {
 .brand img {
   width: 48px;
   height: 48px;
-  border-radius: 50%;
-  object-fit: cover;
+  border-radius: 0;
+  object-fit: contain;
 }
 
 .brand-text h1 {
